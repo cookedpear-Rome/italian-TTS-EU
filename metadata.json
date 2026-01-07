@@ -1,0 +1,7 @@
+{
+  "name": "Gemini TTS Studio",
+  "description": "A high-quality Text-to-Speech application powered by Gemini 2.5 Flash. Type your text, preview the audio, and download the result as a high-fidelity WAV file.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
